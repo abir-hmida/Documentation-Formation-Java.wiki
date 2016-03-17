@@ -13,7 +13,7 @@
 <ul style="list-style-type: none;padding-left: 10px;">
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="https://github.com/abir-hmida/Documentation-Formation-Java/wiki/JEE">JEE</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="https://github.com/abir-hmida/Documentation-Formation-Java/wiki/Les-JSP">Les Java Server Page</a></span></li>
-<li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Ajax</a></span></li>
+<li style="padding-bottom: 5px;"><span class="wikilink"><a href="https://github.com/abir-hmida/Documentation-Formation-Java/wiki/Ajax">Ajax</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Java et les bases de données</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Java et XML</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Autres</a></span></li>
