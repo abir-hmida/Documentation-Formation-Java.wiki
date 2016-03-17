@@ -11,7 +11,7 @@
 <div id="xwikisommaireArticlesHeader" class=""><h6>Les Articles</h6></div>
 <div id="xwikisommaireArticlesContent" class="">
 <ul style="list-style-type: none;padding-left: 10px;">
-<li style="padding-bottom: 5px;"><span class="wikilink"><a href="">JEE</a></span></li>
+<li style="padding-bottom: 5px;"><span class="wikilink"><a href="https://github.com/abir-hmida/Documentation-Formation-Java/wiki/JEE">JEE</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Les Java Server Page</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Ajax</a></span></li>
 <li style="padding-bottom: 5px;"><span class="wikilink"><a href="">Java et les bases de données</a></span></li>
