@@ -1,4 +1,4 @@
-<br>Les JSP sont un standard permettant de développer des applications Web interactives, c'est à-
+ <br>Les JSP sont un standard permettant de développer des applications Web interactives, c'est à-
 dire dont le contenu est dynamique.</br>
  <br>Une page web JSP (repérable par l'extension .jsp) aura un contenu
 pouvant être différent selon certains paramètres (des informations stockées dans une base de données, les
@@ -16,19 +16,28 @@ permettant au serveur Web de savoir que le code compris à l'intérieur de ces b
 de renvoyer du code HTML au navigateur du client.</br>
 <br>Une JSP est composée de code à destination du client ( HTML, WML, ...) et de code Java
 inséré à l'intérieur de balise spéciale</br>
-###  :+1: Extrait de page.jsp
-<blockquote> 
-<html>
-<body>
-Une page HTML !
-<script language="jsp">
-// Traitement java
-....
-</script>
-</body>
-</html>
-</blockquote> 
+###  :+1: Extrait de page.jsp:
 
+<img src="Bibliothèques\images\Capture.jpg" class="imageGauche"  />
 
+###  :+1:Le fonctionnement des JSP:
+<p>Une page utilisant les JSP est exécutée au moment de la requête par un moteur de JSP,
+fonctionnant généralement avec un serveur Web ou un serveur applicatif. Le modèle des JSP étant dérivé
+de celui des servlets (en effet les JSP sont un moyen d'écrire des servlets), celle-ci est donc une classe
+Java dérivant de la classe HttpServlet, et utilisant les méthodes do Get() et doPost permettant de renvoyer
+une réponse HTTP.
+
+<br></br> Lorsqu'un utilisateur appelle une page JSP, le serveur Web appelle le moteur de JSP qui crée
+un code source Java à partir du script JSP, compile la classe afin de fournir un fichier compilé (d'extension
+.class), c'est-à-dire qu'il constitue en fait une servlet à partir du script JSP...
+
+<br></br> En réalité ce processus est un peu plus perfectionné: le moteur de JSP vérifie si la date du
+fichier .jsp correspond à celle du fichier .class. Le moteur de JSP ne transforme et compile uniquement la
+classe au cas où le script JSP a été mis à jour. Ainsi, le fait que la compilation ne se fasse que lors de la
+mise à jour du script JSP, fait de cette technologies une des plus rapides pour créer des pages dynamiques.
+
+<br></br>En effet, la plupart des technologies de pages actives (ASP,PHP,...) reposent sur un code
+interprété, ce qui requiert beaucoup de ressources pour fournir la réponse HTTP. Etant donné que les JSP
+sont compilées (en fait il s'agit d'un bytecode) elles sont beaucoup plus rapides à l'exécution.</p>
 
 
