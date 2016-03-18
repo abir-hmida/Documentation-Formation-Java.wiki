@@ -39,5 +39,14 @@ mise à jour du script JSP, fait de cette technologies une des plus rapides pour
 <br></br>En effet, la plupart des technologies de pages actives (ASP,PHP,...) reposent sur un code
 interprété, ce qui requiert beaucoup de ressources pour fournir la réponse HTTP. Etant donné que les JSP
 sont compilées (en fait il s'agit d'un bytecode) elles sont beaucoup plus rapides à l'exécution.</p>
+###:+1:Caractéristiques des JSP:
+
+Les JSP permettent donc d'écrire facilement des servlets, en incluant dans des balises
+spécifiques le code JSP au sein du fichier HTML. De cette façon, elles fournissent une technologie rapide
+afin de créer des pages dynamiques.
+De plus, les JSP étant basées sur Java côté serveur possèdent toutes les caractèrisitques
+faisant la force de Java:
+* les JSP sont orientées objet
+* les JSP sont portables
 
 
