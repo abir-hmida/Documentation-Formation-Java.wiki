@@ -50,6 +50,6 @@ faisant la force de Java:
 * les JSP sont portables
 
 <ul style="list-style-type: none;padding-left: 10px;">
-<li style="padding-bottom: 5px;"><span class="wikilink"><a href="https://github.com/abir-hmida/Documentation-Formation-Java/wiki/JEE">exemple de code jsp realisé au cours de mon alternance</a></span></li>
+<li style="padding-bottom: 5px;"><span class="wikilink"><a href="https://github.com/abir-hmida/Documentation-Formation-Java/wiki/JEE">exemple de code jsp realisé au cours de mon alternance: </a></span></li>
 
 
